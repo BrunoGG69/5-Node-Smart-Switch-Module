@@ -1,0 +1,17 @@
+# KiCad per-user state, locks and autosaves
+*.kicad_prl
+*.lck
+*-backups/
+fp-info-cache
+_autosave-*
+\#auto_saved_files\#
+.history/
+
+# Backup copies
+*-bak
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

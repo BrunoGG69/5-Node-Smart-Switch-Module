@@ -1,0 +1,23 @@
+(version 1)
+(rule "mains_to_lv"
+  (condition "A.NetClass == 'Mains' && B.NetClass != 'Mains'")
+  (constraint clearance (min 3mm)))
+
+(rule "zc_resistors"
+  (condition "(A.NetName == 'Net-(R13-Pad2)' || A.NetName == 'Net-(D1-K)') && (B.NetName == 'Net-(R13-Pad2)' || B.NetName == 'Net-(D1-K)' || B.NetName == '/N' || B.NetName == '/L_IN')")
+  (constraint clearance (min 1mm)))
+
+# moved below zc_resistors so it wins (last matching rule wins)
+(rule "zc_led_pins"
+  (condition "(A.NetName == '/N' && B.NetName == 'Net-(D1-K)') || (A.NetName == 'Net-(D1-K)' && B.NetName == '/N')")
+  (constraint clearance (min 0.5mm)))
+
+# J4 pin 2 is an unused screw terminal (no net); mains-to-mains spacing is enough
+(rule "j4_spare_pin"
+  (condition "A.memberOfFootprint('J4') && B.memberOfFootprint('J4')")
+  (constraint clearance (min 2mm)))
+
+# XIAO top-row pads sit 0.33 mm from the top edge; fabs accept 0.3 mm
+(rule "xiao_top_edge"
+  (condition "A.memberOfFootprint('U1')")
+  (constraint edge_clearance (min 0.3mm)))

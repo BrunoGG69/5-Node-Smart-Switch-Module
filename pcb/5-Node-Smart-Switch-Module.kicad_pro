@@ -585,7 +585,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../cad/5-Node-Smart-Switch-Module.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

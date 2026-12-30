@@ -90,27 +90,36 @@ Relays turn on when the pin is HIGH. Switches read LOW when they are closed.
 
 </details>
 
-<details>
-<summary><b>Parts</b></summary>
+## BOM
+Parts for one board. Prices are in Indian rupees (₹), approximate as of December 2026.
 
-| Part | Quantity |
-|---|---|
-| Seeed Studio XIAO ESP32-C6 | 1 |
-| Hi-Link HLK-5M05 power supply | 1 |
-| Hongfa HF46F/5-HS1T relay | 5 |
-| ULN2003A relay driver (DIP-16) | 1 |
-| PC817 optocoupler (DIP-4) | 1 |
-| 2-way screw terminal, 5.08 mm | 7 |
-| 5 x 20 mm fuse with clips | 1 |
-| Varistor, 7 mm disc | 1 |
-| 1N4148 diode | 1 |
-| 1k resistor | 6 |
-| 10k resistor | 6 |
-| 47k 0.5 W resistor | 2 |
-| 100 nF ceramic capacitor | 6 |
-| 220 uF electrolytic capacitor | 1 |
+| Part | Reference | Qty | Price each (₹) | Cost (₹) | Buy |
+|---|---|---|---|---|---|
+| PCB | - | 1 | 233.33 | 233.33 | - |
+| Seeed Studio XIAO ESP32-C6 | U1 | 1 | 945.00 | 945.00 | [Robocraze](https://robocraze.com/products/seeed-studio-xiao-esp32-c6-development-board-supports-wi-fi-6-ble-5-0-zigbee-thread) |
+| 2.4 GHz antenna with U.FL plug | - | 1 | 149.00 | 149.00 | [Robocraze](https://robocraze.com/products/2-4ghz-wireless-pcb-antenna-with-ipex-u-fl-connector) |
+| Female header strip, 2.54 mm (cut 2 x 7 pins) | U1 | 1 | 12.00 | 12.00 | [Robu](https://robu.in/product/2-54mm-1x40-pin-female-single-row-header-strip-pack-of-10/) |
+| Hi-Link HLK-5M05 power supply | U4 | 1 | 307.00 | 307.00 | [Robu](https://robu.in/product/hlk-5m05-5v-5w-switch-power-supply-module/) |
+| Hongfa HF46F/5-HS1T relay | K1-K5 | 5 | 45.00 | 225.00 | [Techiesms](https://techiesms.com/product/hf46f-5v-pcb-sealed-relaypack-of-5/) |
+| ULN2003A relay driver (DIP-16) | U2 | 1 | 21.00 | 21.00 | [Robu](https://robu.in/product/uln2003-7-darlington-transistor-arrays-ic-dip-16-package/) |
+| 16-pin DIP socket | U2 | 1 | 8.00 | 8.00 | [Robu](https://robu.in/product/16-pin-dip-ic-socket-base-adaptor-pack-of-5/) |
+| PC817 optocoupler (DIP-4) | U3 | 1 | 7.00 | 7.00 | [Robu](https://robu.in/product/pc817-dip-4-transistor-output-optocoupler-pack-of-5-ics/) |
+| KF301 2-way screw terminal, 5.08 mm | J1-J7 | 7 | 9.00 | 63.00 | [Robu](https://robu.in/product/kf301-2-pin-5-08mm-pitch-plug-in-screw-terminal-block-connector-pack-of-5/) |
+| Glass fuse, 5 x 20 mm, 1 A | F1 | 1 | 9.00 | 9.00 | [Robu](https://robu.in/product/520mm-250v-1a-glass-tube-fuse-pack-of-10/) |
+| Fuse clip, 5 x 20 mm | F1 | 2 | 9.00 | 18.00 | [Robu](https://robu.in/product/520mm-0-3mm-fuse-holder-clip-5-08mm-interval/) |
+| Varistor 07D471K | RV1 | 1 | 11.00 | 11.00 | [Robu](https://robu.in/product/mov-07d471k-bourns-775v-385v-300v-470v-plugin-varistors-rohs/) |
+| 1N4148 diode | D1 | 1 | 1.31 | 1.31 | [Robu](https://robu.in/product/1n4148pf-semtech-do-35-switching-diodes-rohs/) |
+| 1k resistor, 0.25 W | R1-R6 | 6 | 0.30 | 1.80 | [Robu](https://robu.in/product/1k-ohm-0-25w-metal-film-resistor-pack-of-100/) |
+| 10k resistor, 0.25 W | R7-R12 | 6 | 0.30 | 1.80 | [Robu](https://robu.in/product/10k-ohm-0-25w-metal-film-resistor-pack-of-100/) |
+| 47k resistor, 0.5 W | R13, R14 | 2 | 0.90 | 1.80 | [Robu](https://robu.in/product/47k-ohm-0-5w-metal-film-resistor-pack-of-50/) |
+| 100 nF 50 V ceramic capacitor | C1-C6 | 6 | 1.03 | 6.18 | [Robu](https://robu.in/product/100nf-50v-disc-capacitor/) |
+| 220 uF 35 V electrolytic capacitor, 105 °C, 8 x 11.5 mm | C7 | 1 | 12.00 | 12.00 | [Robu](https://robu.in/product/35px220mefc8x11-5-rubycon-aluminum-electrolytic-capacitor-220uf-35v-20-radial/) |
+| **Total per board** | | | | **2033.22** | |
 
-</details>
+- The PCB price is from an order of 6 boards for ₹1400.
+- The total does not include the 3D printed case or shipping.
+- Some parts are sold only in packs, so the first order costs more than this. The price here is for one piece.
+- F1 only protects the power supply. The 2 A fuse for the live wire going to J1 is extra.
 
 ## Firmware
 

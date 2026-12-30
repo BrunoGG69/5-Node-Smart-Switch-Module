@@ -116,11 +116,6 @@ Parts for one board. Prices are in Indian rupees (₹), approximate as of Decemb
 | 220 uF 35 V electrolytic capacitor, 105 °C, 8 x 11.5 mm | C7 | 1 | 12.00 | 12.00 | [Robu](https://robu.in/product/35px220mefc8x11-5-rubycon-aluminum-electrolytic-capacitor-220uf-35v-20-radial/) |
 | **Total per board** | | | | **2033.22** | |
 
-- The PCB price is from an order of 6 boards for ₹1400.
-- The total does not include the 3D printed case or shipping.
-- Some parts are sold only in packs, so the first order costs more than this. The price here is for one piece.
-- F1 only protects the power supply. The 2 A fuse for the live wire going to J1 is extra.
-
 ## Firmware
 
 - Source: `firmware/firmware.ino`

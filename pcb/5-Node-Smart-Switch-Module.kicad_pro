@@ -583,7 +583,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../assets/pcb_routing/",
       "specctra_dsn": "",
       "step": "../cad/5-Node-Smart-Switch-Module.step",
       "vrml": ""
